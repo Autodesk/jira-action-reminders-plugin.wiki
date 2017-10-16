@@ -21,3 +21,15 @@ admin/admin
 * CASE 01 - To remind/re-notify users to action If issues are not updated last 5 days.
 * CASE 02 - To auto transition issues from one state to another (e.g. Waiting for Customers to Closed) If issues have no update from customers last 14 days.
 * CASE 03 - On completion from some build or project related job,  we can trigger specific action reminder using REST API to remind/re-notify users for action. OR auto transition an issues to another state for action.
+
+### REST API
+GET http://localhost:8080/rest/actionreminders/1.0/run/config/id/{configId}
+
+Query Parameters:
+* configId (Number)
+
+Response: [Status: 200]
+```
+$ curl -u"admin:secret" -XGET https://jirapoc.autodesk.com/rest/actionreminders/1.0/run/config/id/1
+{"message":"successful.","status":1}
+```
