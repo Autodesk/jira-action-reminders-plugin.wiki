@@ -30,7 +30,7 @@ Query Parameters:
 
 Response: [Status: 200]
 
-`$ curl -u"admin:secret" -XGET https://jirapoc.autodesk.com/rest/actionreminders/1.0/run/config/id/1`
+`$ curl -u"admin:secret" -XGET http://localhost:8080/rest/actionreminders/1.0/run/config/id/1`
 
 `{"message":"successful.","status":1}`
 
