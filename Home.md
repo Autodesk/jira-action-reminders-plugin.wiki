@@ -12,7 +12,7 @@ Welcome to the adsk-jira-action-reminders-plugin wiki!
 * Plugin processes JQL query issues only if part of defined project Ignores if Action does not exists in issue available actions list
 * Supports max 1000 issues per query to process
  
-### POC JIRA TEST INSTANCE: 
+### POC JIRA Data Center Test Instance: 
 https://jirapoc.autodesk.com/
 ### Login: 
 admin/admin
