@@ -13,8 +13,24 @@
 ![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/3-action-reminders-edit.PNG)
 
 
-### Step-4: Actions & Reminders Plugin config page
+### Actions & Reminders Plugin configuration and debugging
+
+Installation
 
 ![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/0-action-reminders-plugin-install.PNG)
 
+Plugin Configuration
+
 ![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/01-action-reminders-plugin-config.PNG)
+
+Schedule config
+
+![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/4-action-reminders-schedule-config.PNG)
+
+![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/3-action-reminders-schedule-display.PNG)
+
+For Debug logs, Go to logging and profiling > default loggers > click configure and add below plugin path
+```
+com.adsk.jira.actionreminders.plugin
+```
+
