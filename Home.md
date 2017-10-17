@@ -1,5 +1,7 @@
 Welcome to the adsk-jira-action-reminders-plugin wiki!
 
+See [Quick Start Document](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/wiki/Quick-Start-FAQ)
+
 ### Plugin features
 * Remind/re-notify defined users for given query issues e.g. (Project = SWTEST AND updated < "-5d") Remind assignee if issues are not updated last 5 days
 * Beside Remind/re-notify, plugin also provides an option to auto transition the issues
