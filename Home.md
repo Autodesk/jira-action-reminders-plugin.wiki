@@ -17,7 +17,7 @@ See [Quick Start Document](https://git.autodesk.com/EngOps/jira-action-reminders
 ### POC JIRA Data Center Test Instance: 
 https://jirapoc.autodesk.com/
 ### Login: 
-admin/admin
+admin/secret (please contact Venkat for creds)
 
 ### Use Cases
 * CASE 01 - To remind/re-notify users to action If issues are not updated last 5 days.
