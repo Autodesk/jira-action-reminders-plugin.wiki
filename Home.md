@@ -12,7 +12,7 @@ See [Quick Start Document](https://git.autodesk.com/EngOps/jira-action-reminders
 * Does not support default project roles i.e. (administrators, developers, users)
 * Does not support default groups i.e. (jira-administrators, jira-developers, jira-users)
 * Plugin processes JQL query issues only if part of defined project and Ignores if Action does not exists in issue available actions list
-* Supports max 1000 issues per query to process
+* Supports max 1000 (by default 25) issues per query to process
  
 ### POC JIRA Data Center Test Instance: 
 https://jirapoc.autodesk.com/
