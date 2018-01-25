@@ -1,20 +1,12 @@
 ## Step-1: Go to project configuration page > Actions & Reminders
 
-![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/1-action-reminders-project-config.PNG)
+![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/1-action-reminders-project-config.JPG)
 
 .
 
 ## Step-2: Add Actions & Reminders
 
-![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/2-action-reminders-add.PNG)
-
-
-.
-
-
-## Step-3: Edit Actions & Reminders
-
-![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/3-action-reminders-edit.PNG)
+![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/2-action-reminders-add.JPG)
 
 
 .
@@ -24,13 +16,13 @@
 
 ### Installation
 
-![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/0-action-reminders-plugin-install.PNG)
+![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/0-action-reminders-plugin-install.JPG)
 
 .
 
 ### Plugin Configuration
 
-![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/01-action-reminders-plugin-config.PNG)
+![Actions & Reminders](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/blob/master/src/main/resources/images/1-action-reminders-plugin-config.JPG)
 
 .
 
