@@ -2,7 +2,7 @@ Welcome to the adsk-jira-action-reminders-plugin wiki!
 
 This plugin provides an automation for project managers/leads to transition issues and send reminders to respective people using JQL query with respective cron schedule.
 
-See [Quick Start Document](https://git.autodesk.com/EngOps/jira-action-reminders-plugin/wiki/Quick-Start-FAQ)
+See [Quick Start Document](https://github.com/Autodesk/jira-action-reminders-plugin/wiki/Quick-Start-FAQ)
 
 ### Plugin features
 * Remind/re-notify defined users for given query issues e.g. (Project = SWTEST AND updated < "-5d") Remind assignee if issues are not updated last 5 days
